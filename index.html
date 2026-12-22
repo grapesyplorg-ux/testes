@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IL Informax</title>
+<meta name="description" content="A IL Informax desenvolve sites, aplicações desktop e plantas baixas e elétricas residenciais, com contrato, prazos claros e testes em cada entrega.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#2B2D31">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="mais.css?v=14">
+</head>
+<body>
+
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+ <defs>
+  <symbol id="mark" viewBox="0 0 600 520">
+   <polygon fill="#D3DADC" points="145,35 235,35 308,165 218,165"/>
+   <polygon fill="#D3DADC" points="128,167 218,167 128,330 38,330"/>
+   <polygon fill="#FFD21F" points="357,82 447,82 358,245 268,245"/>
+   <polygon fill="#D3DADC" points="470,206 560,206 470,370 380,370"/>
+   <polygon fill="#D3DADC" points="242,290 332,290 243,453 153,453"/>
+   <polygon fill="#FFD21F" points="292,370 380,370 455,500 365,500"/>
+  </symbol>
+ </defs>
+</svg>
+
+<div class="boot" id="boot" aria-hidden="true">
+ <svg class="boot-mark" viewBox="0 0 600 520"><use href="#mark"/></svg>
+ <div class="boot-line"><span>A INICIAR SISTEMA</span><b id="bootpct">000</b></div>
+ <div class="boot-bar"><i id="bootbar"></i></div>
+</div>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="ring-cursor" id="cursor" aria-hidden="true"></div>
+<div class="spot" id="spot" aria-hidden="true"></div>
+
+<header class="top" id="top">
+ <div class="wrap bar">
+  <a class="brand" href="#inicio" aria-label="IL Informax, início"><svg viewBox="0 0 600 520" aria-hidden="true"><use href="#mark"/></svg><span>IL Informax</span></a>
+  <nav id="nav" aria-label="Principal">
+   <a href="#servicos">Serviços</a><a href="#processo">Como trabalhamos</a><a href="#tecnologia">Tecnologia</a><a href="#portfolio">Portfólio</a><a href="#equipa">Equipa</a><a href="#contacto">Orçamento</a><a href="#redes">Redes</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+ </div>
+</header>
+
+<main id="inicio">
+
+<section class="hero"><img class="heroart" src="art-dinamico.webp" alt="">
+ <canvas class="net" id="net" aria-hidden="true"></canvas>
+ <div class="floor" aria-hidden="true"><i></i></div>
+ <div class="wrap hero-in">
+  <div class="hero-copy">
+   <p class="sys"><span class="pulse"></span>SISTEMA ONLINE · MAPUTO, MOÇAMBIQUE</p>
+   <h1 aria-label="Tecnologia e projeto técnico com rigor profissional.">
+    <span class="w" aria-hidden="true"><span>Tecnologia</span></span>
+    <span class="w" aria-hidden="true"><span>e</span></span>
+    <span class="w" aria-hidden="true"><span>projeto</span></span>
+    <span class="w" aria-hidden="true"><span>técnico</span></span>
+    <span class="w" aria-hidden="true"><span>com</span></span>
+    <span class="w out" aria-hidden="true"><span>rigor</span></span>
+    <span class="w out" aria-hidden="true"><span>profissional.</span></span>
+   </h1>
+   <p class="typeline" aria-hidden="true"><span class="prompt">&gt;</span> Criamos <b id="rot">sites</b><i class="caret"></i></p>
+   <p class="lead-h">A IL Informax desenvolve sites, aplicações desktop e plantas residenciais para clientes que exigem qualidade, prazos claros e total confidencialidade.</p>
+   <div class="acts"><a class="btn" href="#contacto">Pedir orçamento</a><a class="btn alt" href="#portfolio" data-mag>Ver projetos</a></div>
+   <div class="trust">
+    <div><strong>Contrato e recibo</strong>em todos os projetos</div>
+    <div><strong>Testes</strong>antes de cada entrega</div>
+    <div><strong>Confidencialidade</strong>dos teus dados</div>
+   </div>
+  </div>
+
+  <div class="stage" id="stage" aria-hidden="true">
+   <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+   <div class="halo"></div>
+   <div class="tilt3d" id="tilt3d">
+    <div class="float">
+     <svg class="pc p1" viewBox="0 0 600 520"><polygon points="145,35 235,35 308,165 218,165"/></svg>
+     <svg class="pc p2" viewBox="0 0 600 520"><polygon points="128,167 218,167 128,330 38,330"/></svg>
+     <svg class="pc p3 y" viewBox="0 0 600 520"><polygon points="357,82 447,82 358,245 268,245"/></svg>
+     <svg class="pc p4" viewBox="0 0 600 520"><polygon points="470,206 560,206 470,370 380,370"/></svg>
+     <svg class="pc p5" viewBox="0 0 600 520"><polygon points="242,290 332,290 243,453 153,453"/></svg>
+     <svg class="pc p6 y" viewBox="0 0 600 520"><polygon points="292,370 380,370 455,500 365,500"/></svg>
+    </div>
+   </div>
+   <div class="hud h1"><i></i>Feito em Maputo</div>
+   <div class="hud h2"><i></i>Testes antes da entrega</div>
+   <div class="hud h3 mono">25.9692° S · 32.5732° E</div>
+  </div>
+ </div>
+
+ <div class="wrap">
+  <div class="stats" aria-label="Em números">
+   <div><b data-count="4" data-pad="2">04</b><span>serviços ativos</span></div>
+   <div><b data-count="2" data-pad="2">02</b><span>sócios responsáveis</span></div>
+   <div><b data-count="4" data-pad="2">04</b><span>etapas por projeto</span></div>
+   <div><b data-count="50" data-suf="%">50%</b><span>de adiantamento para começar</span></div>
+  </div>
+ </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker">
+ <span>Sites estáticos e dinâmicos</span><em>◆</em><span>Aplicações desktop</span><em>◆</em><span>Planta baixa</span><em>◆</em><span>Planta elétrica</span><em>◆</em><span>HTML</span><em>◆</em><span>CSS</span><em>◆</em><span>JavaScript</span><em>◆</em><span>PHP</span><em>◆</em><span>Java</span><em>◆</em><span>MySQL</span><em>◆</em>
+</div></div>
+
+<section id="servicos" class="sec"><div class="wrap">
+ <header class="sh rv">
+  <p class="mono tag-l">/serviços</p>
+  <h2>Serviços</h2>
+  <p class="lead">Soluções digitais e projetos técnicos feitos à medida de cada cliente.</p>
+ </header>
+ <div class="bento">
+  <article class="svc wide rv" data-tilt>
+   <span class="code mono">SRV/01</span>
+   <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="38" height="28" rx="2"/><path d="M5 15h38M16 44h16M24 36v8"/><path d="M15 25l-3 3 3 3M33 25l3 3-3 3M26 23l-4 10"/></svg>
+   <h3>Sites estáticos e dinâmicos</h3>
+   <p>Presença online profissional e sistemas web com base de dados, contas de utilizador e painel de gestão, desenvolvidos com boas práticas de segurança.</p>
+  <a class="saber" href="landing.html">Clique para saber mais →</a></article>
+  <article class="svc wide rv" data-tilt>
+   <span class="code mono">SRV/02</span>
+   <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="40" height="27" rx="2"/><path d="M14 42h20M24 33v9"/><path d="M11 26l7-7 6 5 10-11"/></svg>
+   <h3>Aplicações desktop</h3>
+   <p>Software à medida para gerir vendas, stock, despesas e relatórios, com interface clara e dados bem organizados.</p>
+  <a class="saber" href="sistemas.html">Clique para saber mais →</a></article>
+  <article class="svc rv" data-tilt>
+   <span class="code mono">SRV/03</span>
+   <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h36v36H6z"/><path d="M6 24h14M28 6v14M28 30v12M42 30H28"/><path d="M20 24v-6"/></svg>
+   <h3>Planta baixa residencial</h3>
+   <p>Projeto da planta com medidas e distribuição dos espaços, pronto para apresentar a engenheiros e construtores.</p>
+  <a class="saber" href="plantas.html">Clique para saber mais →</a></article>
+  <article class="svc rv" data-tilt>
+   <span class="code mono">SRV/04</span>
+   <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M27 4L11 26h12l-2 18 16-22H25z"/></svg>
+   <h3>Planta elétrica</h3>
+   <p>Distribuição de pontos de luz, tomadas e quadro elétrico, elaborada para validação técnica antes da obra.</p>
+  <a class="saber" href="plantas.html">Clique para saber mais →</a></article>
+  <article class="svc soon rv">
+   <span class="code mono">SRV/05</span>
+   <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="21" width="30" height="21" rx="2"/><path d="M15 21v-6a9 9 0 0118 0v6M24 30v5"/></svg>
+   <h3>Instalação elétrica residencial</h3>
+   <p>Será oferecida assim que estiverem cumpridos todos os requisitos legais e de segurança.</p>
+   <span class="pill">Em breve</span>
+  <a class="saber" href="plantas.html">Clique para saber mais →</a></article>
+ </div>
+</div></section>
+
+<section id="processo" class="sec silver"><div class="wrap">
+ <header class="sh rv">
+  <p class="mono tag-l">/método</p>
+  <h2>Como trabalhamos</h2>
+  <p class="lead">Cada projeto segue o mesmo método, com tudo combinado por escrito.</p>
+ </header>
+ <ol class="steps" id="steps">
+  <span class="track" aria-hidden="true"><i id="trackfill"></i></span>
+  <li class="rv"><span class="num">1</span><h3>Conversa</h3><p>Percebemos o teu objetivo e definimos o que será entregue.</p></li>
+  <li class="rv"><span class="num">2</span><h3>Proposta e contrato</h3><p>Preço, prazo e entregas por escrito, com 50% de adiantamento para começar.</p></li>
+  <li class="rv"><span class="num">3</span><h3>Construção e testes</h3><p>Acompanhas o progresso e nós testamos tudo antes da entrega.</p></li>
+  <li class="rv"><span class="num">4</span><h3>Entrega e apoio</h3><p>Entregamos com recibo, explicamos o uso e damos apoio nos ajustes.</p></li>
+ </ol>
+</div></section>
+
+<section id="tecnologia" class="sec tech"><div class="wrap tech-grid">
+ <div class="rv">
+  <p class="mono tag-l">/tecnologia</p>
+  <h2>Engenharia por trás de cada projeto</h2>
+  <p class="lead">Desenvolvemos com tecnologias consolidadas e revemos o código antes de cada entrega.</p>
+  <div class="stack">
+   <div><h3>Front-end</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+   <div><h3>Back-end</h3><div class="chips"><span>PHP</span><span>Java</span></div></div>
+   <div><h3>Base de dados</h3><div class="chips"><span>MySQL</span></div></div>
+  </div>
+ </div>
+ <div class="term rv" id="term" role="img" aria-label="Simulação de terminal com as etapas de um projeto da IL Informax">
+  <div class="term-bar"><i></i><i></i><i></i><span class="mono">informax@maputo:~/projeto</span></div>
+  <pre class="term-body mono" aria-hidden="true"><span class="ln cmd">$ informax novo-projeto --cliente tu</span>
+<span class="ln">&gt; a perceber o objetivo ......... <b>ok</b></span>
+<span class="ln">&gt; contrato e recibo ............ <b>ok</b></span>
+<span class="ln">&gt; front-end: HTML CSS JS ....... <b>ok</b></span>
+<span class="ln">&gt; back-end: PHP Java ........... <b>ok</b></span>
+<span class="ln">&gt; base de dados: MySQL ......... <b>ok</b></span>
+<span class="ln">&gt; testes antes da entrega ...... <b>ok</b></span>
+<span class="ln">&gt; revisão final ................ <b>ok</b></span>
+<span class="ln done">✔ pronto para entrega<i class="caret"></i></span></pre>
+ </div>
+</div></section>
+
+<section id="portfolio" class="sec"><div class="wrap">
+ <header class="sh rv">
+  <p class="mono tag-l">/portfólio</p>
+  <h2>Portfólio</h2>
+  <p class="lead">O nosso trabalho em cada área. Escolhe um setor para ver o que entregamos.</p>
+ </header>
+ <div class="tabs rv" role="tablist" aria-label="Setores do portfólio">
+  <button class="tab" role="tab" id="t0" aria-controls="p0" aria-selected="true">Site dinâmico</button>
+  <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Aplicação desktop</button>
+  <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Planta baixa e elétrica</button>
+ </div>
+
+ <div class="view" role="tabpanel" id="p0" aria-labelledby="t0">
+  <div class="shot" data-label="Imagem ilustrativa"><img class="larga" src="v-dinamico.jpg" alt="Exemplo ilustrativo"></div>
+  <div class="vtxt"><h3>Sistemas web dinâmicos</h3><p>Sites com base de dados, login de utilizadores e painel de administração, construídos com validação de dados e boas práticas de segurança.</p>
+  <ul><li>Painel para gerir o conteúdo do site</li><li>Contas e permissões de utilizador</li><li>Formulários com validação</li></ul></div>
+ </div>
+
+ <div class="view" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+  <div class="shot" data-label="Imagem ilustrativa"><img class="larga" src="v-s-gestao.jpg" alt="Exemplo ilustrativo"></div>
+  <div class="vtxt"><h3>Aplicações desktop à medida</h3><p>Programas para o computador que organizam o dia a dia do teu negócio, com interface simples e relatórios claros.</p>
+  <ul><li>Registo de vendas e despesas</li><li>Cálculo de lucro e relatórios</li><li>Dados organizados e fáceis de consultar</li></ul></div>
+ </div>
+
+ <div class="view" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+  <div class="shot plan" data-label="Imagem ilustrativa">
+   <img src="img-eletrica.jpg" alt="Exemplo de planta baixa com esquema elétrico" width="750" height="468" loading="lazy">
+   <span class="scan" aria-hidden="true"></span>
+  </div>
+  <div class="vtxt"><h3>Plantas baixas e elétricas</h3><p>Desenho técnico da casa com medidas, distribuição dos espaços e esquema elétrico, preparado para validação por um técnico qualificado.</p>
+  <ul><li>Planta baixa com medidas</li><li>Pontos de luz e tomadas</li><li>Quadro elétrico</li></ul></div>
+ </div>
+
+ 
+ <div class="offer rv"><span class="mono">PROGRAMA DE LANÇAMENTO</span><p>Três projetos com condições especiais para os primeiros clientes da IL Informax.</p></div>
+</div></section>
+
+<section id="equipa" class="sec"><div class="wrap">
+ <header class="sh rv">
+  <p class="mono tag-l">/equipa</p>
+  <h2>A equipa</h2>
+  <p class="lead">Toca na fotografia para conhecer o portfólio e os contactos de cada sócio.</p>
+ </header>
+ <div class="duo"><a class="who rv" href="iandro.html"><span class="ring"><span class="foto f-iandro">IW</span></span><h3>Iandro Watchley Amos</h3><p>Sites, aplicações e eletrónica</p><em>Ver portfólio</em></a><a class="who rv" href="lasley.html"><span class="ring"><span class="foto f-lasley">LL</span></span><h3>Lasley Antonio Langa</h3><p>Sites, redes e instalação elétrica</p><em>Ver portfólio</em></a></div>
+</div></section>
+
+<div class="wrap"><section><h2>Como atendemos</h2><ol><li>Conta-nos o que precisa.</li><li>Enviamos a proposta com prazo e preço.</li><li>Combinamos tudo por escrito.</li><li>Criamos, mostramos e testamos consigo.</li><li>Entregamos e explicamos como usar.</li></ol></section><details class="opin"><summary>Opinião dos clientes</summary><p>Ainda não publicámos opiniões. Se já trabalhou connosco, diga-nos o que mais gostou e o que podemos melhorar.</p><a class="btn" href="index.html#contacto">Deixar opinião</a></details></div>
+<section id="contacto" class="sec"><div class="wrap caixa">
+<h2>Mensagem e orçamento</h2>
+<p class="lead">Escreve o que precisas. Respondemos com uma proposta e um prazo.</p>
+<details class="precos"><summary>Ver preçário</summary><table><tbody><tr><th scope="row">Landing page</th><td>sob consulta</td></tr><tr><th scope="row">Site</th><td>sob consulta</td></tr><tr><th scope="row">Loja virtual</th><td>sob consulta</td></tr><tr><th scope="row">Sistema com base de dados</th><td>sob consulta</td></tr><tr><th scope="row">Aplicação desktop</th><td>sob consulta</td></tr><tr><th scope="row">Planta baixa</th><td>sob consulta</td></tr><tr><th scope="row">Planta elétrica</th><td>sob consulta</td></tr></tbody></table>
+<p>O preço depende do que o projeto precisa e é combinado por escrito. Domínio e hospedagem à parte.</p></details>
+<form id="form" novalidate>
+<label for="nome">O teu nome<input id="nome" name="nome" type="text" maxlength="60" autocomplete="name" required></label>
+<label for="com">Falar com<select id="com" name="com"><option value="iandro">Iandro (sites e aplicações)</option><option value="lasley">Lasley (plantas e atendimento)</option></select></label>
+<label for="servico">Serviço<select id="servico" name="servico"><option>Landing page</option><option>Site</option><option>Loja virtual</option><option>Sistema com base de dados</option><option>Aplicação desktop</option><option>Planta baixa</option><option>Planta elétrica</option><option>Outro</option></select></label>
+<label for="msg">Mensagem<textarea id="msg" name="msg" maxlength="500" required></textarea></label>
+<button class="btn" type="submit">Enviar pelo WhatsApp</button>
+<p id="aviso" role="alert"></p>
+<p class="note">Abre o WhatsApp com a tua mensagem pronta. Este site não guarda os teus dados.</p>
+</form></div></section>
+<section id="redes" class="sec"><div class="wrap"><h2>Segue a IL Informax</h2><div class="redes"><a data-rede="instagram" href="https://www.instagram.com/ilinformax" target="_blank" rel="noopener noreferrer">Instagram @IL Informax</a><a data-rede="facebook" href="https://www.facebook.com/share/1CefbbmnEF/" target="_blank" rel="noopener noreferrer">Facebook IL Informax</a></div></div></section>
+</main>
+
+<footer class="foot">
+ <div class="big" aria-hidden="true">IL INFORMAX</div>
+ <div class="wrap foot-in">© <span id="ano">2026</span> IL Informax. Todos os direitos reservados. Maputo, Moçambique.</div>
+</footer>
+
+<script src="redes.js"></script>
+<script src="script.js"></script>
+<script src="mais.js?v=14"></script>
+</body>
+</html>
